@@ -7,8 +7,6 @@ all: results/horse_pop_plot_largest_sd.png \
 	reports/qmd_example.html \
 	reports/qmd_example.pdf
 
-
-
 # generate figures and objects for report
 results/horse_pop_plot_largest_sd.png results/horse_pops_plot.png results/horses_spread.csv: source/generate_figures.R
 	Rscript source/generate_figures.R --input_dir="data/00030067-eng.csv" \
